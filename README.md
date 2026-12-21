@@ -15,10 +15,10 @@ El proyecto se centra en la maquetación de una interfaz moderna utilizando **HT
 
 ### Modo claro
 
-![Nimbo - Modo claro](captura-escritorio-claro.webp)
+![Nimbo - Modo claro](captura-escritorio-claro.png)
 
 ### Modo oscuro
 
-![Nimbo - Modo oscuro](captura-escritorio-oscuro.webp)
+![Nimbo - Modo oscuro](captura-escritorio-oscuro.png)
 
 **Nota:** Nimbo es un proyecto de maquetación frontend. Los planes de suscripción, la gestión de tareas y el formulario de acceso son elementos demostrativos y no están conectados a un backend.
